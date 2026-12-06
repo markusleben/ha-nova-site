@@ -170,7 +170,7 @@ press, request pulse, window lighting up); final frame for no-JS and reduced mot
         </div>
         <div class="says-row" role="listitem">
           <p class="says-quote">“Pair my new Zigbee bulb”</p>
-          <p class="says-result">Works with ZHA or Zigbee2MQTT. Helps you get the bulb ready and opens the network, usually after one preview. Closes it once the bulb joins, then names the bulb and puts it in a room. A device that needs an install code or QR code is added in ZHA or Zigbee2MQTT itself. If an automation or script in your home unlocks, opens, or disarms something, pairing waits for your&nbsp;OK.</p>
+          <p class="says-result">Works with ZHA or Zigbee2MQTT. Helps you get the bulb ready and opens the network, usually after one preview. Closes it once the bulb joins, then names the bulb and puts it in a room. A device that needs an install code or QR code is added in ZHA or Zigbee2MQTT itself. If an automation or script in your home unlocks, opens, or disarms something, opening the network waits for your&nbsp;OK.</p>
         </div>
         <div class="says-row" role="listitem">
           <p class="says-quote">“Turn this Node-RED flow into an automation”</p>
@@ -523,7 +523,7 @@ press, request pulse, window lighting up); final frame for no-JS and reduced mot
     <p class="note">Needs Home&nbsp;Assistant 2026.10 or newer, on HA&nbsp;OS or Supervised. Only the owner can turn it on. Then the owner picks who else may use&nbsp;it.</p>
     <details class="more">
       <summary>More about chat apps</summary>
-      <p>ChatGPT: use it on a computer, with a paid plan. On a phone, ChatGPT can only answer. <a href="#chatgpt">Which plans?</a></p>
+      <p>ChatGPT: use it on a computer, with a paid plan. On a phone, ChatGPT may not allow some changes, such as deletes. <a href="#chatgpt">Which plans?</a></p>
       <p>On the NOVA page, the owner picks who else may use chat apps, each at a level: Ask only, Use the home, or Manage everything. Each person signs in with their own Home&nbsp;Assistant login. A level never goes above the person’s role in Home&nbsp;Assistant. Only administrators get Manage&nbsp;everything.</p>
       <p>Unlocks, opening a garage door or gate, turning off the alarm, and deletes wait for a tap on the phone of the person who asked. Below Manage everything, deletes and other configuration changes are refused, even with a phone. No phone? At Manage everything, you type a four-digit code in the chat. Below it, those changes are refused. The AI can see that code too, so it protects less than your phone. On the NOVA page, turn off “Codes in the chat” to require the phone, or turn on “Chat apps can only&nbsp;read”.</p>
       <p>Everyday actions, like a light, run right away. Then HA&nbsp;NOVA checks them. But at first, Claude asks before each step. That’s Claude, not HA&nbsp;NOVA. To stop it, open Customize → Connectors → HA&nbsp;NOVA in Claude. With a linked phone, set every tool to “Always allow”. HA&nbsp;NOVA still shows a preview before bigger changes, and your phone asks before unlocks, turning off the alarm, and deletes. No phone? Set every tool to “Always allow”, except “Run a confirmed change”. Leave that one on “Needs approval”, so Claude still asks before each bigger&nbsp;change.</p>
@@ -653,7 +653,7 @@ press, request pulse, window lighting up); final frame for no-JS and reduced mot
       </div>
       <div class="faq-item" id="chatgpt">
         <dt>Does it work with ChatGPT?</dt>
-        <dd>Yes, on a computer. ChatGPT needs a paid plan that lets you add your own plugins. We tested Pro. The free plan can’t. On a phone, ChatGPT can only answer, so use the Claude app&nbsp;there.</dd>
+        <dd>Yes, on a computer. ChatGPT needs a paid plan that lets you add your own plugins. We tested Pro. The free plan can’t. On a phone, ChatGPT may not allow some changes, such as deletes. Then use a computer or the Claude&nbsp;app.</dd>
       </div>
       <div class="faq-item" id="uninstall">
         <dt>How do I remove it?</dt>
