@@ -448,6 +448,8 @@ main .section { scroll-margin-top: 1rem; }
   margin: 1.1rem 0 2.5rem;
   font-size: 1.125rem;
 }
+.section-lead:has(+ .purpose) { margin-bottom: 0; }
+.purpose { max-width: var(--measure); margin: 0.6rem 0 2.5rem; }
 
 /* ---------- Authored neon scenes ---------- */
 
@@ -959,9 +961,37 @@ main .section { scroll-margin-top: 1rem; }
 /* land the hero button on the heading, not on the section's top padding */
 main #get-started { scroll-margin-top: calc(0.5rem - clamp(5rem, 13vh, 8.5rem)); }
 
-/* the three steps sit above the console they describe */
-.section-start > .steps-title { margin-top: 0; text-align: center; }
-.section-start > .steps { margin-bottom: 3.5rem; }
+/* Choose your path: two short ways in, side by side above the console both use */
+.paths {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem;
+  margin: 0 0 3rem;
+}
+.path { border-top: 1px solid var(--hairline); padding-top: 1.5rem; }
+.path h3 { margin: 0; font-size: 1.25rem; line-height: 1.3; text-wrap: balance; }
+.path-need { margin: 0.5rem 0 0; font-size: 0.9375rem; }
+.path-steps { list-style: none; counter-reset: step; margin: 1.25rem 0 0; padding: 0; }
+.path-steps li { counter-increment: step; position: relative; padding-left: 2rem; }
+.path-steps li + li { margin-top: 0.85rem; }
+.path-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  color: var(--cyan);
+  font-weight: 700;
+  font-size: 0.9375rem;
+}
+.path-steps strong, .path-one strong { color: var(--ink); }
+.path-one { margin: 1.25rem 0 0; }
+.path-label { margin: 0.9rem 0 0.5rem; color: var(--ink); font-weight: 600; font-size: 0.9375rem; }
+.path-clients li { padding: 0.3rem 0.85rem; font-size: 0.875rem; }
+.path-more { margin: 1.1rem 0 0; font-size: 0.9375rem; }
+
+/* the illustrated walk-through, folded under the console: the fold keeps the
+   column of its siblings, the three steps open to the section's full width */
+.section-start { container-type: inline-size; }
+.more-wide .steps { width: 100cqw; margin-top: 1.5rem; }
 
 .console {
   position: relative;
@@ -1234,13 +1264,6 @@ main #get-started { scroll-margin-top: calc(0.5rem - clamp(5rem, 13vh, 8.5rem));
   100% { opacity: 0; transform: translateX(100%); }
 }
 
-.clients-label {
-  margin: 3rem 0 0.75rem;
-  color: var(--ink);
-  font-weight: 600;
-  font-size: 0.9375rem;
-}
-
 .clients {
   list-style: none;
   margin: 0;
@@ -1400,6 +1423,7 @@ main #get-started { scroll-margin-top: calc(0.5rem - clamp(5rem, 13vh, 8.5rem));
 
 @media (max-width: 860px) {
   .rules, .faq { grid-template-columns: 1fr; gap: 1.25rem; }
+  .paths { grid-template-columns: 1fr; gap: 2rem; }
 
   /* the bar keeps only what you need on a small screen */
   .topbar-wide { display: none; }
