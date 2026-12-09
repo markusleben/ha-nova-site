@@ -22,7 +22,7 @@
   <meta name="twitter:title" content="HA NOVA — Talk to your home. Every change checked.">
   <meta name="twitter:description" content="Connect your AI app to Home Assistant. Simple things run right away. Other changes show a preview. Unlocks, opening a garage door or gate, turning off the alarm, and deletes wait for your OK.">
   <meta name="twitter:image" content="https://hanova.app/assets/social-preview.png">
-  <link rel="stylesheet" href="styles.css?h=df4f9b490c">
+  <link rel="stylesheet" href="styles.css?h=9421c9c58a">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -69,8 +69,8 @@ press, request pulse, window lighting up); final frame for no-JS and reduced mot
   <h1 class="hero-tagline"><span class="visually-hidden">HA NOVA — </span>Talk to your home.<br>Every change checked.</h1>
   <p class="hero-sub">Connect your AI to Home&nbsp;Assistant: simple things run right away, other changes show a preview first, and risky ones wait for your&nbsp;OK.</p>
   <p class="hero-ctas">
-    <a class="btn btn-primary" href="#get-started">Get started</a>
-    <a class="btn btn-ghost" href="demo/">Try HA NOVA in 1 minute</a>
+    <a class="btn btn-primary" href="demo/">Try HA NOVA in 1 minute</a>
+    <a class="btn btn-ghost" href="#get-started">Choose your path</a>
   </p>
   <p class="hero-try">No install needed to try&nbsp;it.</p>
 </section>
@@ -78,6 +78,7 @@ press, request pulse, window lighting up); final frame for no-JS and reduced mot
   <section class="section" id="what-you-can-do">
     <h2>What you can do</h2>
     <p class="section-lead">Talk to the AI app you already use. HA&nbsp;NOVA does the careful&nbsp;part.</p>
+    <p class="purpose">It’s made for managing and changing your home, not for a faster light&nbsp;switch.</p>
     <figure class="figure chat" data-reveal>
       <svg class="scene" viewBox="0 0 400 172" role="img" aria-label="You write: Turn off the kitchen light. HA NOVA answers: It’s off. I checked.">
         <g class="bubble-you">
@@ -339,49 +340,33 @@ press, request pulse, window lighting up); final frame for no-JS and reduced mot
   </section>
 
   <section class="section section-start" id="get-started">
-    <h2>Get started</h2>
-    <p class="section-lead">One line to copy. One setup page. One sign&#8209;in.</p>
-    <h3 class="steps-title" id="pairing">Three steps to connect</h3>
-    <ol class="steps">
-      <li data-reveal>
-        <svg class="scene" viewBox="0 0 240 160" role="img" aria-label="A terminal window with one command typed in">
-          <rect class="d n" x="20" y="20" width="200" height="120" rx="10"/>
-          <circle cx="38" cy="36" r="3" fill="rgba(184, 204, 224, 0.5)" stroke="none"/>
-          <circle cx="52" cy="36" r="3" fill="rgba(184, 204, 224, 0.5)" stroke="none"/>
-          <circle cx="66" cy="36" r="3" fill="rgba(184, 204, 224, 0.5)" stroke="none"/>
-          <path class="d c" d="M40 70 l10 8 l-10 8" pathLength="1"/>
-          <path class="d c" d="M60 78 h62" pathLength="1"/>
-          <path class="d c" d="M132 78 h40" pathLength="1"/>
-          <path class="d c cursor" d="M40 110 h12" stroke-width="3"/>
-        </svg>
-        <strong>Run the installer.</strong> Paste one line on your computer. A page opens and finds your Home&nbsp;Assistant and AI&nbsp;apps.
-      </li>
-      <li data-reveal>
-        <svg class="scene" viewBox="0 0 240 160" role="img" aria-label="The Home Assistant login in your browser, with a Sign in button">
-          <rect class="d n" x="40" y="8" width="160" height="144" rx="12"/>
-          <path class="d c" d="M104 46 L120 32 L136 46" pathLength="1"/>
-          <path class="d c" d="M108 43 V56 H132 V43" pathLength="1"/>
-          <rect class="d n" x="64" y="68" width="112" height="22" rx="5"/>
-          <g class="press">
-            <rect class="d c" x="60" y="106" width="120" height="28" rx="14"/>
-            <text x="120" y="124" text-anchor="middle" class="t-btn">Sign in</text>
-          </g>
-        </svg>
-        <strong>Sign in with Home&nbsp;Assistant.</strong> Use the owner account: the first one made in Home&nbsp;Assistant. Setup installs the NOVA Relay App if&nbsp;needed.
-      </li>
-      <li data-reveal>
-        <svg class="scene" viewBox="0 0 240 160" role="img" aria-label="Your phone asks to link, with an Allow button">
-          <rect class="d n" x="86" y="6" width="68" height="148" rx="13"/>
-          <path class="d n" d="M110 18 H130"/>
-          <path class="d n" d="M100 50 H140 M100 64 H128"/>
-          <g class="press">
-            <rect class="d c" x="96" y="100" width="48" height="26" rx="13"/>
-            <text x="120" y="117" text-anchor="middle" class="t-btn">Allow</text>
-          </g>
-        </svg>
-        <strong>Choose your safety net, then look around.</strong> Setup asks once whether risky changes are confirmed on this computer with one click. Say yes only if nobody else uses it. Pick whose phone should confirm, then tap “Allow” on that phone. Then you see your home at a&nbsp;glance.
-      </li>
-    </ol>
+    <h2>Choose your path</h2>
+    <p class="section-lead">Two short ways in. Both usually start with the line&nbsp;below.</p>
+    <div class="paths">
+      <div class="path" id="path-chat">
+        <h3>Claude in the browser or on your phone</h3>
+        <p class="path-need">Needs Home&nbsp;Assistant 2026.10 or newer on Home&nbsp;Assistant&nbsp;OS, and a way in from the internet: Home&nbsp;Assistant Link, or your own public HTTPS&nbsp;address.</p>
+        <ol class="path-steps">
+          <li><strong>Turn on remote access</strong> in Home&nbsp;Assistant Link. Or set your own HTTPS address as Home&nbsp;Assistant’s external&nbsp;URL.</li>
+          <li><strong>Run setup once, on a computer.</strong> Run the line below and sign in as the owner. No AI app there? Choose “I use Claude or ChatGPT in the browser”. Setup installs the NOVA Relay App if needed, then offers chat apps. Turning them on usually restarts Home&nbsp;Assistant once; setup asks first. The NOVA Relay App already runs? Turn on chat apps on the NOVA page in Home&nbsp;Assistant&nbsp;instead.</li>
+          <li><strong>Click “Add to Claude”,</strong> then Add, and sign in with your Home&nbsp;Assistant login. The Claude app on your phone uses it too, with the same Claude&nbsp;account.</li>
+        </ol>
+        <p class="path-more"><a href="#chat-apps">More about Claude and ChatGPT</a></p>
+      </div>
+      <div class="path" id="path-computer">
+        <h3>An AI program on your computer</h3>
+        <p class="path-label" id="works-with">Works with</p>
+        <ul class="clients path-clients" role="list" aria-labelledby="works-with">
+          <li>Claude Code</li>
+          <li>Claude Desktop</li>
+          <li>Codex</li>
+          <li>OpenCode</li>
+          <li>Google Antigravity</li>
+          <li>Hermes Agent <span class="preview">preview</span></li>
+        </ul>
+        <p class="path-one"><strong>Run the line below.</strong> A page opens, finds your Home&nbsp;Assistant and your AI apps, and sets them up. Sign in once as the owner. Setup installs the NOVA Relay App if&nbsp;needed.</p>
+      </div>
+    </div>
     <div class="console start-console" data-reveal>
       <svg class="scene console-frame" aria-hidden="true" focusable="false"><rect class="d c" x="0" y="0" width="100%" height="100%" rx="24" pathLength="1"/></svg>
       <div class="console-bar">
@@ -423,6 +408,49 @@ press, request pulse, window lighting up); final frame for no-JS and reduced mot
       <p class="visually-hidden" role="status" id="copy-status"></p>
     </div>
     <p class="start-alt">Want to look first? <a href="demo/">Try the demo house</a>.</p>
+    <details class="more more-wide">
+      <summary>What computer setup does, step by step</summary>
+      <ol class="steps" id="pairing">
+        <li data-reveal>
+          <svg class="scene" viewBox="0 0 240 160" role="img" aria-label="A terminal window with one command typed in">
+            <rect class="d n" x="20" y="20" width="200" height="120" rx="10"/>
+            <circle cx="38" cy="36" r="3" fill="rgba(184, 204, 224, 0.5)" stroke="none"/>
+            <circle cx="52" cy="36" r="3" fill="rgba(184, 204, 224, 0.5)" stroke="none"/>
+            <circle cx="66" cy="36" r="3" fill="rgba(184, 204, 224, 0.5)" stroke="none"/>
+            <path class="d c" d="M40 70 l10 8 l-10 8" pathLength="1"/>
+            <path class="d c" d="M60 78 h62" pathLength="1"/>
+            <path class="d c" d="M132 78 h40" pathLength="1"/>
+            <path class="d c cursor" d="M40 110 h12" stroke-width="3"/>
+          </svg>
+          <strong>Run the installer.</strong> Paste one line on your computer. A page opens and finds your Home&nbsp;Assistant and AI&nbsp;apps.
+        </li>
+        <li data-reveal>
+          <svg class="scene" viewBox="0 0 240 160" role="img" aria-label="The Home Assistant login in your browser, with a Sign in button">
+            <rect class="d n" x="40" y="8" width="160" height="144" rx="12"/>
+            <path class="d c" d="M104 46 L120 32 L136 46" pathLength="1"/>
+            <path class="d c" d="M108 43 V56 H132 V43" pathLength="1"/>
+            <rect class="d n" x="64" y="68" width="112" height="22" rx="5"/>
+            <g class="press">
+              <rect class="d c" x="60" y="106" width="120" height="28" rx="14"/>
+              <text x="120" y="124" text-anchor="middle" class="t-btn">Sign in</text>
+            </g>
+          </svg>
+          <strong>Sign in with Home&nbsp;Assistant.</strong> Use the owner account: the first one made in Home&nbsp;Assistant. Setup installs the NOVA Relay App if&nbsp;needed.
+        </li>
+        <li data-reveal>
+          <svg class="scene" viewBox="0 0 240 160" role="img" aria-label="Your phone asks to link, with an Allow button">
+            <rect class="d n" x="86" y="6" width="68" height="148" rx="13"/>
+            <path class="d n" d="M110 18 H130"/>
+            <path class="d n" d="M100 50 H140 M100 64 H128"/>
+            <g class="press">
+              <rect class="d c" x="96" y="100" width="48" height="26" rx="13"/>
+              <text x="120" y="117" text-anchor="middle" class="t-btn">Allow</text>
+            </g>
+          </svg>
+          <strong>Choose your safety net, then look around.</strong> Setup asks once whether risky changes are confirmed on this computer with one click. Say yes only if nobody else uses it. Pick whose phone should confirm, then tap “Allow” on that phone. Then you see your home at a&nbsp;glance.
+        </li>
+      </ol>
+    </details>
     <details class="more">
       <summary>Not the owner?</summary>
       <p>The page asks the owner to sign in on this computer. If the owner can’t come over, any Home&nbsp;Assistant administrator makes a six-digit code for you. A computer connected with an administrator’s code works only while that person is still an administrator. See “Connect with a code”&nbsp;below.</p>
@@ -441,16 +469,6 @@ press, request pulse, window lighting up); final frame for no-JS and reduced mot
       <p>Any install type. On HA&nbsp;OS and Supervised, setup installs the NOVA Relay App for&nbsp;you.</p>
       <p>Container and Core run the same relay as a standalone container, set up with a token. It uses one shared token, not one connection per device. It has no NOVA page, so only a linked phone confirms. It has no chat apps and no Home&nbsp;Assistant Link. Follow <a href="https://github.com/markusleben/ha-nova/blob/main/docs/reference/relay-container.md" target="_blank" rel="noopener noreferrer">the standalone container guide<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
     </details>
-    <p class="clients-label">Works with</p>
-    <ul class="clients">
-      <li>Claude Code</li>
-      <li>Claude Desktop</li>
-      <li>Codex</li>
-      <li>OpenCode</li>
-      <li>Google Antigravity</li>
-      <li>Hermes Agent <span class="preview">preview</span></li>
-    </ul>
-    <p class="note">No AI app on your computer? <a href="#chat-apps">Use Claude or ChatGPT</a>.</p>
     <p class="note">HA&nbsp;NOVA is young. Back up your setup before you let AI change&nbsp;anything.</p>
   </section>
 
@@ -652,6 +670,10 @@ press, request pulse, window lighting up); final frame for no-JS and reduced mot
         <dt>What data leaves my home?</dt>
         <dd>Nothing goes to HA&nbsp;NOVA: no HA&nbsp;NOVA cloud, no usage data, no install counts. Away from home, it goes through your own Home&nbsp;Assistant Link, and HA&nbsp;NOVA gets none of it. Your AI app sees what it reads, and its maker’s rules apply. The demo house keeps a short log: see the <a href="privacy.html">privacy page</a>.</dd>
       </div>
+      <div class="faq-item" id="home-assistant-ai">
+        <dt>How does this fit with Home&nbsp;Assistant’s own AI&nbsp;tools?</dt>
+        <dd>They run side by side. HA&nbsp;NOVA connects your AI app on its own, so you can keep using Home&nbsp;Assistant’s own AI&nbsp;tools. HA&nbsp;NOVA’s checks cover what your AI does through HA&nbsp;NOVA.</dd>
+      </div>
       <div class="faq-item" id="codes">
         <dt>Can the AI see my codes?</dt>
         <dd>Not the stored ones. The Relay’s login, a lock or alarm code in its settings, the backup password, the Thread network key, and camera and image sign-in tokens stay hidden. Codes written into automations are not&nbsp;hidden.</dd>
@@ -696,6 +718,7 @@ press, request pulse, window lighting up); final frame for no-JS and reduced mot
         <li><a href="https://github.com/markusleben/ha-nova" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
         <li><a href="https://github.com/markusleben/ha-nova/issues" target="_blank" rel="noopener noreferrer">Report a problem<span class="visually-hidden"> (opens in a new tab)</span></a></li>
         <li><a href="https://github.com/markusleben/ha-nova/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://glama.ai/mcp/servers/markusleben/ha-nova" target="_blank" rel="noopener noreferrer">Listed on Glama<span class="visually-hidden"> (opens in a new tab)</span></a></li>
         <li><a href="privacy.html">Privacy</a></li>
         <li><a href="https://demo.hanova.app/abuse" target="_blank" rel="noopener noreferrer">Report abuse<span class="visually-hidden"> (opens in a new tab)</span></a></li>
       </ul>
@@ -825,7 +848,7 @@ if ('IntersectionObserver' in window && 'inert' in HTMLElement.prototype &&
       f.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;border:0;opacity:.004;pointer-events:none;z-index:-1';
       // transparent like the real reveal layers; the hero (inside <main>) keeps
       // every section on the same sub-pixel offset as on the page
-      f.srcdoc = '<!doctype html><html class="js"><link rel="stylesheet" href="styles.css?h=df4f9b490c"><style>' +
+      f.srcdoc = '<!doctype html><html class="js"><link rel="stylesheet" href="styles.css?h=9421c9c58a"><style>' +
         'html{overflow:hidden}html,body{background:none}html::before,html::after,body::before,body::after,main::before{content:none}' +
         '[data-reveal],[data-reveal] *,[data-reveal]::before{transition-delay:var(--warm-start)!important;animation-delay:var(--warm-start)!important}' +
         '.warm-snap *,.warm-snap *::before{transition:none!important;animation:none!important}' +
